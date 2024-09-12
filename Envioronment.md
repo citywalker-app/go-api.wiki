@@ -1,4 +1,4 @@
-```
+```env
 # Stage status to start server:
 #   - "dev", for start server without graceful shutdown
 #   - "prod", for start server with graceful shutdown
